@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caffeine</title>
+    <style>
+    .card {
+    transition: all 0.4s ease; 
+    border: none;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-15px); 
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2); 
+    cursor: pointer;}
+
+    
+    </style>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  
+</head>
+<body>
+    
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Caffeine</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Ana Sehife</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Endirimler</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Menyu</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link disabled" aria-disabled="true">Elaqe</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+    <div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6 text-center">
+            <h3 class="fw-bold mb-4">Kofe Qiymətini Öyrən</h3>
+            <div class="input-group mb-3 shadow-sm rounded-pill overflow-hidden">
+                <input type="text" id="kofeAd" class="form-control border-0 ps-4" placeholder="Məs: Ice Latte">
+                <button class="btn btn-dark px-4" onclick="qiymetGoster()">Qiyməti Tap</button>
+            </div>
+            <h4 id="netice" class="mt-3"></h4>
+        </div>
+    </div>
+</div>
+   
+    <h4 id="netice" class="mt-3 text-secondary"></h4>
+</div>
+
+<div id="sam" class="container">
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+  <div class="col">
+    <div class="card" id="sam">
+      <img src="1.png" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Espresso Blend</h5>
+        <p class="card-text">Tünd şokolad və qovrulmuş fındıq notları ilə zəngin, enerjinizi bərpa edən klassik dad.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="2.png" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Signature Cold Brew</h5>
+        <p class="card-text">18 saat ərzində soyuq dəmlənmiş, aşağı turşuluqlu və ipək kimi hamar teksturalı yay enerjisi.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="4.png" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Keyfiyyətli Dənələr</h5>
+        <p class="card-text">Dünyanın ən yaxşı fermalarından seçilmiş 100% Arabika dənələri.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="3.png" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Caffeine</h5>
+        <p class="card-text">En yaxsi kofeler</p>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+<div class="text-center my-4">
+    <button class="btn btn-outline-secondary filter-btn" data-filter="all">Hamısı</button>
+    <button class="btn btn-outline-secondary filter-btn" data-filter="hot">İsti</button>
+    <button class="btn btn-outline-secondary filter-btn" data-filter="cold">Soyuq</button>
+</div>
+
+<div class="container my-5">
+    <h3 class="text-center fw-bold mb-5">Sizdən Gələnlər</h3>
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="p-4 border-0 shadow-sm rounded-4 bg-body-tertiary h-100">
+                <div class="d-flex align-items-center mb-3">
+                    <div class="bg-dark text-white rounded-circle d-flex align-items-center justify-content-center" style="width: 45px; height: 45px;">Z</div>
+                    <div class="ms-3">
+                        <h6 class="mb-0 fw-bold">Zema</h6>
+                        <small class="text-warning">★★★★★</small>
+                    </div>
+                </div>
+                <p class="text-muted mb-0">"Espresso dənələri çox təzədir. Paket açılan kimi bütün evi ətir bürüdü!"</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="p-4 border-0 shadow-sm rounded-4 bg-body-tertiary h-100">
+                <div class="d-flex align-items-center mb-3">
+                    <div class="bg-dark text-white rounded-circle d-flex align-items-center justify-content-center" style="width: 45px; height: 45px;">L</div>
+                    <div class="ms-3">
+                        <h6 class="mb-0 fw-bold">Lela</h6>
+                        <small class="text-warning">★★★★★</small>
+                    </div>
+                </div>
+                <p class="text-muted mb-0">"Hər gün işə getməzdən əvvəl bura uğramasam günüm başlamır. Personal çox gülərüzdür."</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="p-4 border-0 shadow-sm rounded-4 bg-body-tertiary h-100">
+                <div class="d-flex align-items-center mb-3">
+                    <div class="bg-dark text-white rounded-circle d-flex align-items-center justify-content-center" style="width: 45px; height: 45px;">M</div>
+                    <div class="ms-3">
+                        <h6 class="mb-0 fw-bold">Medis</h6>
+                        <small class="text-warning">★★★★☆</small>
+                    </div>
+                </div>
+                <p class="text-muted mb-0">"Soyuq kofeləri tək keçirəm. Şəkərsiz variantları da çox dadlıdır."</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container my-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6 text-center">
+            <h5 class="fw-bold mb-4">Sənin də fikrin bizə maraqlıdır</h5>
+            <form>
+                <div class="mb-3">
+                    <input type="text" class="form-control rounded-pill border-secondary" placeholder="Adınız və Soyadınız" required>
+                </div>
+                <div class="mb-3">
+                    <textarea class="form-control rounded-4 border-secondary" rows="3" placeholder="Kofemizi bəyəndinizmi?" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-dark rounded-pill px-5">Rəyini Göndər</button>
+            </form>
+        </div>
+    </div>
+</div>
+
+<script>
+    const kofeMenyu = new Map();
+kofeMenyu.set('Espresso', 4);
+kofeMenyu.set('Americano', 7);
+kofeMenyu.set('Latte', 9);
+kofeMenyu.set('Cappuccino', 8);
+kofeMenyu.set('Ice Latte', 12);
+kofeMenyu.set('Iced Caramel Macchiato', 13);
+
+function qiymetGoster() {
+    const ad = document.getElementById('kofeAd').value;
+    const qiymet = kofeMenyu.get(ad);
+    const neticeSahesi = document.getElementById('netice');
+
+    if (qiymet !== undefined) {
+        neticeSahesi.innerHTML = ` ${ad} - <strong>${qiymet} AZN</strong>`;
+        neticeSahesi.style.color = "#2C1B18";
+    } else {
+        neticeSahesi.innerHTML = " Bu məhsul menyuda yoxdur.";
+        neticeSahesi.style.color = "red";
+    }
+}
+</script>
+
+<footer class="mt-5 py-4 border-top">
+    <div class="container text-center">
+        <h2 class="fw-bold">CAFFEINE</h2>
+        <p class="text-muted">Hər fincanda bir hekayə.</p>
+        <div class="d-flex justify-content-center gap-3 mb-3">
+            <a href="#" class="text-decoration-none text-dark">Instagram</a>
+            <a href="#" class="text-decoration-none text-dark">Facebook</a>
+            <a href="#" class="text-decoration-none text-dark">Twitter</a>
+        </div>
+        <small> Masudva Gunesh &copy;2026 </small>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
